@@ -42,6 +42,4 @@ The client application is written in python, so ensure your device can support t
 
 4. Add your server details to the `connection_data.json` file
 
-5. Change the path to icon and connection_data files to be correct for your device (to allow your to create easy shortcuts)
-
-6. Run `main.py` to start the app
+5. Run `main.py` to start the app
