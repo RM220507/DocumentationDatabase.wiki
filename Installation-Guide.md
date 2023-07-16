@@ -18,7 +18,7 @@ In theory, any device connected to your network can be used as a server. I recom
 
 5. Create a new user to access the database securely <br/>
 `CREATE USER '<USERNAME>'@'%' IDENTIFIED BY '<PASSWORD';` <br/>
-`GRANT SELECT, UPDATE, INSERT, DELETE ON documentation.* to '<>USERNAME'@'%';`
+`GRANT SELECT, UPDATE, INSERT, DELETE ON documentation.* to '<USERNAME>'@'%';`
 
 6. Flush the privilege table to finalise the creation of the database and user <br/>
 `FLUSH PRIVILEGES;` 
