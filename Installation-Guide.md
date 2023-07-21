@@ -32,7 +32,7 @@ This sets up your server so that it can receive connections from any device on y
 The client application is written in python, so ensure your device can support this and has python 3.8 or newer installed before continuing.
 
 1. Install the required dependencies <br/>
-`pip install mysql-connector-python pymysql`
+`pip install mysql-connector-python pymysql customtkinter`
 
 2. Clone the repository <br/>
 `git clone https://github.com/RM220507/DocumentationDatabase.git`
