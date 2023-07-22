@@ -18,6 +18,6 @@ The results panel (on the right hand side of the window) displays all the data s
 To add a new language or type, simply type the name into the `Name` field and click `Add Lang` or `Add Type`. Any data in the other fields will simply be ignored.
 
 # Adding Links
-(See [Adding Languages or Types](#adding-languages-or-types) for an image of the Add New panel.
+(See [Adding Languages or Types](#adding-languages-or-types) for an image of the Add New panel.)
 
 To add a new link, fill in all the fields and press `Add Link`. The link should then be searchable on the database.
