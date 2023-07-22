@@ -11,7 +11,7 @@ To use advanced search, first check the `Advanced Search` checkbox. Then, to add
 
 # Viewing Results
 ![A view of some example results](https://github.com/RM220507/DocumentationDatabase/blob/main/images/results.png) <br/>
-The results panel (on the right hand side of the window) displays all the data stored about links that match your search query. Simply copy the full link from the `URL` field into a browser to open the link
+The results panel (on the right hand side of the window) displays all the data stored about links that match your search query. Simply click the button that contains the link to open the page.
 
 # Adding Languages or Types
 ![A view of the add panel](https://github.com/RM220507/DocumentationDatabase/blob/main/images/add.png) <br/>
